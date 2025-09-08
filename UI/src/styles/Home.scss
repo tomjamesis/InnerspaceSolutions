@@ -1,3 +1,5 @@
+@import './_colors.scss';
+
 .home {
   padding-top: 80px; // Account for fixed navbar
   position: relative;
@@ -36,30 +38,28 @@
     gap: 2rem;
     padding: 2rem;
     
-    .hero-overlay {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(255, 255, 255, 0.9);
-      z-index: -1;
-    }
-
-    .hero-content {
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba($background-primary, 0.9);
+        z-index: -1;
+      }    .hero-content {
       flex: 1;
       padding: 2rem;
 
-      h1 {
-        margin-bottom: 2rem;
-        color: #333;
-      }
+        h1 {
+          margin-bottom: 2rem;
+          color: $text-primary;
+        }
 
-      .features-panel {
-        background-color: white;
-        padding: 2rem;
-        border-radius: 8px;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        .features-panel {
+          background-color: $background-primary;
+          padding: 2rem;
+          border-radius: 8px;
+          box-shadow: 0 2px 4px rgba($cerulean, 0.1);
 
         ul {
           list-style-type: none;
@@ -73,7 +73,7 @@
               content: "✓";
               position: absolute;
               left: 0;
-              color: #007bff;
+              color: $primary;
             }
           }
         }
@@ -87,9 +87,9 @@
     max-width: 600px;
     margin: 4rem auto;
     padding: 2rem;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: rgba($background-primary, 0.95);
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 4px rgba($cerulean, 0.1);
 
     h2 {
       text-align: center;
@@ -105,7 +105,7 @@
       .character-count {
         margin-top: 0.5rem;
         text-align: right;
-        color: #666;
+        color: $text-secondary;
         font-size: 0.875rem;
       }
     }

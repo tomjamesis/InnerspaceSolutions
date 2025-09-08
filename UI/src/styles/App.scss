@@ -1,3 +1,5 @@
+@import './_colors.scss';
+
 // Base styles
 * {
   margin: 0;
@@ -8,6 +10,8 @@
 body {
   font-family: 'Arial', sans-serif;
   line-height: 1.6;
+  background-color: $background-primary;
+  color: $text-primary;
 }
 
 .app {
@@ -26,12 +30,12 @@ button {
   padding: 0.5rem 1rem;
   border: none;
   border-radius: 4px;
-  background-color: #007bff;
+  background-color: $primary;
   color: white;
   font-size: 1rem;
 
   &:hover {
-    background-color: #0056b3;
+    background-color: $secondary;
   }
 }
 
@@ -54,13 +58,13 @@ button {
   textarea {
     width: 100%;
     padding: 0.5rem;
-    border: 1px solid #ddd;
+    border: 1px solid $border-color;
     border-radius: 4px;
     font-size: 1rem;
 
     &:focus {
       outline: none;
-      border-color: #007bff;
+      border-color: $primary;
     }
   }
 

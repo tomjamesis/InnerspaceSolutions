@@ -1,6 +1,8 @@
+@import './_colors.scss';
+
 .navbar {
-  background-color: #ffffff;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: $background-primary;
+  box-shadow: 0 2px 4px rgba($cerulean, 0.1);
   padding: 1rem 2rem;
   position: fixed;
   top: 0;
@@ -14,7 +16,7 @@
   .navbar-brand {
     a {
       text-decoration: none;
-      color: #333;
+      color: $primary;
       font-size: 1.5rem;
       font-weight: bold;
     }
@@ -26,12 +28,12 @@
 
     a {
       text-decoration: none;
-      color: #333;
+      color: $text-primary;
       font-weight: 500;
       transition: color 0.3s ease;
 
       &:hover {
-        color: #007bff;
+        color: $link-color;
       }
     }
   }

@@ -1,3 +1,5 @@
+@import './_colors.scss';
+
 .about {
   padding-top: 80px; // Account for fixed navbar
   max-width: 1200px;
@@ -8,14 +10,14 @@
     margin-bottom: 4rem;
 
     h1 {
-      color: #333;
+      color: $text-primary;
       margin-bottom: 2rem;
     }
 
     p {
       margin-bottom: 1.5rem;
       line-height: 1.8;
-      color: #666;
+      color: $text-secondary;
     }
   }
 
@@ -31,10 +33,10 @@
       gap: 2rem;
 
       .testimonial-card {
-        background-color: white;
+        background-color: $background-primary;
         padding: 2rem;
         border-radius: 8px;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 2px 4px rgba($cerulean, 0.1);
 
         .stars {
           margin-bottom: 1rem;
@@ -47,12 +49,12 @@
         .testimonial-text {
           margin-bottom: 1rem;
           font-style: italic;
-          color: #666;
+          color: $text-secondary;
         }
 
         .testimonial-author {
           font-weight: bold;
-          color: #333;
+          color: $text-primary;
         }
       }
     }

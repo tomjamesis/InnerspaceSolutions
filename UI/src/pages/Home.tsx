@@ -39,21 +39,21 @@ const Home: React.FC = () => {
       </div>
       <section className="hero">
         <div className="hero-overlay">
-        
-        <div className="hero-content">
-          <h1>Loft conversion specialists covering Sussex, Surrey and Kent</h1>
-          <div className="features-panel">
-            <ul>
-              <li>Over 30 years experience</li>
-              <li>Over 2,000 loft conversions completed</li>
-              <li>Innovative, fully bespoke designs</li>
-              <li>Professional, highly skilled team of tradesmen</li>
-              <li>Industry leading knowledge and advice</li>
-              <li>Full project management, throughout design, planning and build</li>
-              <li>5 year warranty</li>
-              <li>Affordable and competitive</li>
-              <li>Recommended, hundreds of available testimonials</li>
-            </ul>
+          <div className="hero-content">
+            <h1>Loft conversion specialists covering Sussex, Surrey and Kent</h1>
+            <div className="features-panel">
+              <ul>
+                <li>Over 30 years experience</li>
+                <li>Over 2,000 loft conversions completed</li>
+                <li>Innovative, fully bespoke designs</li>
+                <li>Professional, highly skilled team of tradesmen</li>
+                <li>Industry leading knowledge and advice</li>
+                <li>Full project management, throughout design, planning and build</li>
+                <li>5 year warranty</li>
+                <li>Affordable and competitive</li>
+                <li>Recommended, hundreds of available testimonials</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
