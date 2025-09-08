@@ -1,0 +1,71 @@
+.about {
+  padding-top: 80px; // Account for fixed navbar
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+
+  .about-content {
+    margin-bottom: 4rem;
+
+    h1 {
+      color: #333;
+      margin-bottom: 2rem;
+    }
+
+    p {
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+      color: #666;
+    }
+  }
+
+  .testimonials {
+    h2 {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+
+      .testimonial-card {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+        .stars {
+          margin-bottom: 1rem;
+
+          .star {
+            margin-right: 0.25rem;
+          }
+        }
+
+        .testimonial-text {
+          margin-bottom: 1rem;
+          font-style: italic;
+          color: #666;
+        }
+
+        .testimonial-author {
+          font-weight: bold;
+          color: #333;
+        }
+      }
+    }
+  }
+}
+
+// Media query for mobile responsiveness
+@media (max-width: 768px) {
+  .about {
+    padding: 1rem;
+
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

@@ -1,0 +1,79 @@
+.contact {
+  padding-top: 80px; // Account for fixed navbar
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+
+  .contact-info {
+    margin-bottom: 4rem;
+    text-align: center;
+
+    h1 {
+      margin-bottom: 2rem;
+      color: #333;
+    }
+
+    .contact-details {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+
+      .contact-method {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        min-width: 250px;
+
+        h3 {
+          color: #007bff;
+          margin-bottom: 1rem;
+        }
+
+        p {
+          color: #666;
+        }
+      }
+    }
+  }
+
+  .terms-conditions {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    h2 {
+      color: #333;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .terms-content {
+      h3 {
+        color: #007bff;
+        margin: 1.5rem 0 1rem;
+      }
+
+      p {
+        color: #666;
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+      }
+    }
+  }
+}
+
+// Media query for mobile responsiveness
+@media (max-width: 768px) {
+  .contact {
+    padding: 1rem;
+
+    .contact-info {
+      .contact-details {
+        flex-direction: column;
+        gap: 2rem;
+      }
+    }
+  }
+}
